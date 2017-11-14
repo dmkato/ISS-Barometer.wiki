@@ -21,6 +21,13 @@
 
 ### Nathan
 1. Language 
+   * Swift
+   * C#
+   * Objective C
+
 2. Data Storage
-3. Settings Page
+   * NSUserDefaults (Local)
+   * Core Data (Local)
+   * SQLite (Server)
+3. Color Palette
 
