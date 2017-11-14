@@ -1,10 +1,18 @@
 ### Daniel
 1. Development Platform
+   * Xcode/Swift
+   * Unity/C#
+   * React-Native/JS
+
 2. Chart Library
- * https://github.com/kevinzhow/PNChart
- * https://github.com/Zomato/DR-charts
- * https://github.com/danielgindi/Charts
+   * [PNChart](https://github.com/kevinzhow/PNChart)
+   * [DRcharts](https://github.com/Zomato/DR-charts)
+   * [Charts](https://github.com/danielgindi/Charts)
+
 3. Organization of UI
+   * Tabbed
+   * Single window
+   * Main page with sub-pages
 
 ### Cade
 1. Barometer Implementation
