@@ -1,0 +1,9 @@
+- seconds per millimeters
+- Millimeters per minute
+- Dp/dt should be triggered by button press as an average since last pressed
+- Three columns
+- Have a rate of change column with dp/dt and dt/dp under it
+- Increase size of pressure x2
+- Integrate an alarm ?
+- Dictate readings of pressed
+- Lock screen button
